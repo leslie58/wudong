@@ -1,0 +1,26 @@
+{
+  "pages": [
+    "pages/login/login",
+    "pages/dashboard/dashboard",
+    "pages/audit/list",
+    "pages/audit/detail",
+    "pages/order/search",
+    "pages/notification/index"
+  ],
+  "window": {
+    "backgroundTextStyle": "light",
+    "navigationBarBackgroundColor": "#1677ff",
+    "navigationBarTitleText": "乌东文旅管理",
+    "navigationBarTextStyle": "white"
+  },
+  "tabBar": {
+    "color": "#999",
+    "selectedColor": "#1677ff",
+    "list": [
+      { "pagePath": "pages/dashboard/dashboard", "text": "看板", "iconPath": "images/dashboard.png", "selectedIconPath": "images/dashboard-active.png" },
+      { "pagePath": "pages/audit/list", "text": "审核", "iconPath": "images/audit.png", "selectedIconPath": "images/audit-active.png" },
+      { "pagePath": "pages/order/search", "text": "订单", "iconPath": "images/order.png", "selectedIconPath": "images/order-active.png" },
+      { "pagePath": "pages/notification/index", "text": "消息", "iconPath": "images/msg.png", "selectedIconPath": "images/msg-active.png" }
+    ]
+  }
+}
